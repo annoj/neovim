@@ -7,7 +7,7 @@ vim.lsp.config.python = {
 vim.lsp.config.yaml = {
 	cmd = { "yaml-language-server", "--stdio" },
 	root_markers = { '.git' },
-	filetypes = { 'yaml', 'yml' },
+	filetypes = { 'yaml', 'yml', 'salt' },
 }
 
 vim.lsp.enable({'python', 'yaml'})
