@@ -10,6 +10,12 @@ vim.lsp.config.yaml = {
 	filetypes = { 'yaml', 'yml', 'salt' },
 }
 
+vim.lsp.config.c = {
+	cmd = { 'clangd' },
+	root_markers = { '.git', '.clangd', 'compile_commands.json' },
+	filetypes = { 'c', 'cpp' },
+}
+
 vim.lsp.enable({'python', 'yaml'})
 
 vim.api.nvim_create_autocmd('LspAttach', {
