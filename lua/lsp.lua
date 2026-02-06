@@ -16,7 +16,7 @@ vim.lsp.config.c = {
 	filetypes = { 'c', 'cpp' },
 }
 
-vim.lsp.enable({'python', 'yaml'})
+vim.lsp.enable({'python', 'yaml', 'c'})
 
 vim.api.nvim_create_autocmd('LspAttach', {
 	callback = function(ev)
