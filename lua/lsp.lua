@@ -12,7 +12,7 @@ vim.lsp.config.yaml = {
 
 vim.lsp.config.c = {
 	cmd = { 'clangd' },
-	root_markers = { '.git', '.clangd', 'compile_commands.json' },
+	root_markers = { '.clangd', 'compile_commands.json', '.git' },
 	filetypes = { 'c', 'cpp' },
 }
 
